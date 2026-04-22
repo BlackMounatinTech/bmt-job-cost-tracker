@@ -1,0 +1,34 @@
+# Secrets — never commit
+.env
+.env.local
+credentials.json
+token.json
+*.pem
+*.key
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Scratch
+.tmp/
+
+# Note: data/projects/*.csv is intentionally committed so the deploy has demo data.
+# Flip this once QuickBooks integration is live and the filesystem is no longer the source of truth.
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,105 @@
+project_name,phase,cost_category,line_item,actual_amount,date,vendor,description,approver
+Maple Ridge Office Tower,Sitework,Labor,Excavation Labor,192000,2025-06-15,,Slight OT due to rock,Mike T.
+Maple Ridge Office Tower,Sitework,Labor,Grading Labor,93000,2025-06-20,,,Mike T.
+Maple Ridge Office Tower,Sitework,Materials,Gravel/Aggregate,118000,2025-06-10,Valley Aggregates,,
+Maple Ridge Office Tower,Sitework,Materials,Erosion Control,30500,2025-06-12,GeoSupply BC,Extra silt fence needed,
+Maple Ridge Office Tower,Sitework,Equipment,Excavator,114000,2025-06-18,Finning,Extra 2 days rental,
+Maple Ridge Office Tower,Sitework,Equipment,Dump Trucks,63000,2025-06-18,Interior Trucking,,
+Maple Ridge Office Tower,Sitework,Subcontractor,Underground Utilities Subcontractor,218000,2025-07-05,Pacific Underground,Unforeseen utility conflict,Mike T.
+Maple Ridge Office Tower,Structural,Labor,Formwork Labor,228000,2025-08-10,,,Dave R.
+Maple Ridge Office Tower,Structural,Labor,Concrete Placement,180000,2025-08-20,,,Dave R.
+Maple Ridge Office Tower,Structural,Labor,Rebar Tying,132000,2025-08-15,,,Dave R.
+Maple Ridge Office Tower,Structural,Labor,Steel Erection Labor,204000,2025-09-10,,Weather delays added 2 days,Dave R.
+Maple Ridge Office Tower,Structural,Materials,Ready-Mix Concrete,318000,2025-08-25,Lafarge,Price increase mid-pour,
+Maple Ridge Office Tower,Structural,Materials,Rebar,188000,2025-08-05,Harris Rebar,,
+Maple Ridge Office Tower,Structural,Materials,Structural Steel,438000,2025-09-01,Supreme Steel,Mill price escalation,
+Maple Ridge Office Tower,Structural,Materials,Formwork Materials,90000,2025-08-08,PERI,,
+Maple Ridge Office Tower,Structural,Equipment,Crane (Steel),148000,2025-09-15,Sterling Crane,,
+Maple Ridge Office Tower,Structural,Equipment,Concrete Pump,74000,2025-08-22,BC Pumping,,
+Maple Ridge Office Tower,Structural,Subcontractor,Steel Fabricator,285000,2025-09-05,Supreme Steel,,Dave R.
+Maple Ridge Office Tower,Mechanical,Labor,Plumbing Rough-in,148000,2025-10-10,,,
+Maple Ridge Office Tower,Mechanical,Labor,HVAC Ductwork Install,162000,2025-10-20,,,
+Maple Ridge Office Tower,Mechanical,Materials,Plumbing Pipe,80000,2025-10-05,Wolseley,,
+Maple Ridge Office Tower,Mechanical,Materials,Plumbing Fixtures,95000,2025-10-25,DERA,,
+Maple Ridge Office Tower,Mechanical,Materials,Ductwork,112000,2025-10-15,BC Sheet Metal,,
+Maple Ridge Office Tower,Mechanical,Materials,HVAC Units,215000,2025-10-18,Trane,,
+Maple Ridge Office Tower,Mechanical,Subcontractor,HVAC Subcontractor,188000,2025-11-01,Interior Mechanical,,
+Maple Ridge Office Tower,Mechanical,Subcontractor,Plumbing Subcontractor,122000,2025-11-05,Valley Plumbing,,
+Maple Ridge Office Tower,Electrical,Labor,Electrical Rough-in,158000,2025-11-10,,,
+Maple Ridge Office Tower,Electrical,Labor,Electrical Trim,83000,2025-12-01,,,
+Maple Ridge Office Tower,Electrical,Materials,Wire and Cable,94000,2025-11-08,Graybar,,
+Maple Ridge Office Tower,Electrical,Materials,Light Fixtures,76000,2025-11-20,Liteline,,
+Maple Ridge Office Tower,Electrical,Materials,Panels and Breakers,67000,2025-11-15,Eaton,,
+Maple Ridge Office Tower,Electrical,Subcontractor,Electrical Subcontractor,168000,2025-12-10,Houle Electric,,
+Maple Ridge Office Tower,Finishes,Labor,Drywall Install,128000,2025-12-15,,,
+Maple Ridge Office Tower,Finishes,Labor,Painting Labor,90000,2026-01-10,,,
+Maple Ridge Office Tower,Finishes,Labor,Flooring Install,74000,2026-01-20,,,
+Maple Ridge Office Tower,Finishes,Materials,Drywall,59500,2025-12-12,CGC,,
+Maple Ridge Office Tower,Finishes,Materials,Paint,36000,2026-01-08,Sherwin-Williams,,
+Maple Ridge Office Tower,Finishes,Materials,Ceramic Tile,68000,2026-01-15,Centura,Tile spec change,
+Maple Ridge Office Tower,Finishes,Materials,Carpet,47000,2026-01-18,Shaw,,
+Maple Ridge Office Tower,Finishes,Subcontractor,Drywall Subcontractor,97000,2026-01-25,Pacific Interiors,,
+Maple Ridge Office Tower,Finishes,Subcontractor,Painting Subcontractor,76000,2026-02-01,CertaPro,,
+Northgate Industrial Park,Sitework,Labor,Excavation Labor,410000,2025-04-15,,"Soil contamination found, extended excavation",Sarah L.
+Northgate Industrial Park,Sitework,Labor,Grading Labor,195000,2025-04-20,,Regrading after remediation,Sarah L.
+Northgate Industrial Park,Sitework,Labor,Compaction,112000,2025-04-25,,,
+Northgate Industrial Park,Sitework,Materials,Gravel/Aggregate,268000,2025-04-10,Valley Aggregates,Extra base material needed,
+Northgate Industrial Park,Sitework,Materials,Fill Material,165000,2025-04-12,Interior Fill,Clean fill for remediated areas,
+Northgate Industrial Park,Sitework,Materials,Geotextile,72000,2025-04-08,GeoSupply BC,Additional layers required,
+Northgate Industrial Park,Sitework,Equipment,Excavator,245000,2025-04-18,Finning,Extended rental for remediation,
+Northgate Industrial Park,Sitework,Equipment,Dozer,158000,2025-04-18,Brandt,,
+Northgate Industrial Park,Sitework,Equipment,Dump Trucks,148000,2025-04-22,Interior Trucking,Contaminated soil hauling,
+Northgate Industrial Park,Sitework,Subcontractor,Earthwork Subcontractor,385000,2025-05-01,BC Earthmovers,,Sarah L.
+Northgate Industrial Park,Sitework,Subcontractor,Underground Utilities Subcontractor,455000,2025-05-15,Pacific Underground,Rerouting around contamination,Sarah L.
+Northgate Industrial Park,Structural,Labor,Formwork Labor,325000,2025-06-10,,,Tom H.
+Northgate Industrial Park,Structural,Labor,Concrete Placement,278000,2025-06-20,,,Tom H.
+Northgate Industrial Park,Structural,Labor,Steel Erection Labor,445000,2025-07-15,,Mezzanine addition + OT,Tom H.
+Northgate Industrial Park,Structural,Materials,Ready-Mix Concrete,510000,2025-06-25,Lafarge,Additional pours for mezzanine,
+Northgate Industrial Park,Structural,Materials,Rebar,315000,2025-06-05,Harris Rebar,,
+Northgate Industrial Park,Structural,Materials,Structural Steel,1120000,2025-07-01,Supreme Steel,Mill price escalation + mezzanine steel,
+Northgate Industrial Park,Structural,Materials,Steel Decking,265000,2025-07-10,Canam,Mezzanine decking,
+Northgate Industrial Park,Structural,Equipment,Crane (Steel),320000,2025-07-20,Sterling Crane,Extended for mezzanine,
+Northgate Industrial Park,Structural,Equipment,Concrete Pump,138000,2025-06-28,BC Pumping,,
+Northgate Industrial Park,Structural,Subcontractor,Steel Fabricator,625000,2025-07-05,Supreme Steel,Escalation clause triggered + mezzanine,Tom H.
+Northgate Industrial Park,Mechanical,Labor,Plumbing Rough-in,225000,2025-08-10,,,
+Northgate Industrial Park,Mechanical,Labor,HVAC Ductwork Install,305000,2025-08-20,,Mezzanine HVAC scope,
+Northgate Industrial Park,Mechanical,Materials,HVAC Units,410000,2025-08-15,Carrier,Additional RTU for mezzanine,
+Northgate Industrial Park,Mechanical,Materials,Ductwork,218000,2025-08-18,BC Sheet Metal,,
+Northgate Industrial Park,Mechanical,Materials,Plumbing Pipe,142000,2025-08-08,Wolseley,,
+Northgate Industrial Park,Mechanical,Subcontractor,HVAC Subcontractor,340000,2025-09-01,Interior Mechanical,,
+Northgate Industrial Park,Mechanical,Subcontractor,Plumbing Subcontractor,208000,2025-09-05,Valley Plumbing,,
+Northgate Industrial Park,Electrical,Labor,Electrical Rough-in,262000,2025-09-15,,,
+Northgate Industrial Park,Electrical,Labor,Electrical Trim,142000,2025-10-10,,,
+Northgate Industrial Park,Electrical,Materials,Wire and Cable,178000,2025-09-12,Graybar,,
+Northgate Industrial Park,Electrical,Materials,Switchgear,228000,2025-09-20,Eaton,Upsized for mezzanine loads,
+Northgate Industrial Park,Electrical,Materials,Light Fixtures,138000,2025-10-01,Liteline,Mezzanine lighting,
+Northgate Industrial Park,Electrical,Subcontractor,Electrical Subcontractor,318000,2025-10-15,Houle Electric,,
+Northgate Industrial Park,Finishes,Labor,Drywall Install,192000,2025-11-10,,Mezzanine office area,
+Northgate Industrial Park,Finishes,Labor,Painting Labor,128000,2025-11-20,,,
+Northgate Industrial Park,Finishes,Materials,Drywall,92000,2025-11-08,CGC,,
+Northgate Industrial Park,Finishes,Materials,Paint,58000,2025-11-18,Sherwin-Williams,,
+Northgate Industrial Park,Finishes,Materials,VCT/LVT Flooring,105000,2025-11-25,Armstrong,,
+Northgate Industrial Park,Finishes,Subcontractor,Painting Subcontractor,125000,2025-12-01,CertaPro,,
+City Centre Parking Structure,Sitework,Labor,Excavation Labor,88000,2025-08-10,,,Jim K.
+City Centre Parking Structure,Sitework,Materials,Gravel/Aggregate,46500,2025-08-05,Valley Aggregates,,
+City Centre Parking Structure,Sitework,Equipment,Excavator,54000,2025-08-12,Finning,,
+City Centre Parking Structure,Sitework,Subcontractor,Underground Utilities Subcontractor,98000,2025-08-20,Pacific Underground,,Jim K.
+City Centre Parking Structure,Structural,Labor,Formwork Labor,140000,2025-09-15,,Minor complexity increase,Jim K.
+City Centre Parking Structure,Structural,Labor,Concrete Placement,112000,2025-09-25,,,Jim K.
+City Centre Parking Structure,Structural,Labor,Rebar Tying,76000,2025-09-20,,,
+City Centre Parking Structure,Structural,Materials,Ready-Mix Concrete,228000,2025-09-28,Lafarge,,
+City Centre Parking Structure,Structural,Materials,Rebar,148000,2025-09-10,Harris Rebar,,
+City Centre Parking Structure,Structural,Materials,Formwork Materials,70000,2025-09-12,PERI,,
+City Centre Parking Structure,Structural,Equipment,Concrete Pump,49000,2025-09-22,BC Pumping,,
+City Centre Parking Structure,Structural,Equipment,Crane (Steel),76000,2025-09-30,Sterling Crane,,
+City Centre Parking Structure,Mechanical,Labor,Plumbing Rough-in,36000,2025-10-15,,,
+City Centre Parking Structure,Mechanical,Materials,Plumbing Pipe,23000,2025-10-10,Wolseley,,
+City Centre Parking Structure,Mechanical,Subcontractor,Plumbing Subcontractor,29000,2025-10-25,Valley Plumbing,,
+City Centre Parking Structure,Electrical,Labor,Electrical Rough-in,67000,2025-11-05,,,
+City Centre Parking Structure,Electrical,Materials,Wire and Cable,39000,2025-11-02,Graybar,,
+City Centre Parking Structure,Electrical,Materials,Light Fixtures,54000,2025-11-10,Liteline,LED upgrade approved,
+City Centre Parking Structure,Electrical,Subcontractor,Electrical Subcontractor,73000,2025-11-20,Houle Electric,,
+City Centre Parking Structure,Finishes,Labor,Painting Labor,29000,2025-12-05,,,
+City Centre Parking Structure,Finishes,Materials,Paint,15500,2025-12-02,Sherwin-Williams,,
+City Centre Parking Structure,Finishes,Materials,Waterproofing Membrane,44500,2025-12-08,Sika,,
+City Centre Parking Structure,Finishes,Subcontractor,Waterproofing Subcontractor,108000,2025-12-15,Pacific Waterproofing,,Jim K.

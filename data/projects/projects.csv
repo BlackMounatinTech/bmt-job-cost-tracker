@@ -1,0 +1,4 @@
+project_name,project_id,contract_value,original_budget,adjusted_budget,phase,status,created_date,pct_complete,billed_to_date
+Maple Ridge Office Tower,MROT-2025,5200000.0,4748000.0,4846000.0,,active,2025-03-15,0.95,4700000.0
+Northgate Industrial Park,NIP-2025,10500000.0,9023000.0,9598000.0,,active,2025-01-10,0.98,10100000.0
+City Centre Parking Structure,CCPS-2025,1850000.0,1633000.0,1678000.0,,active,2025-06-01,0.9,1600000.0

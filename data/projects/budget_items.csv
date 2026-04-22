@@ -1,0 +1,105 @@
+project_name,phase,cost_category,line_item,budgeted_amount
+Maple Ridge Office Tower,Sitework,Labor,Excavation Labor,185000
+Maple Ridge Office Tower,Sitework,Labor,Grading Labor,95000
+Maple Ridge Office Tower,Sitework,Materials,Gravel/Aggregate,120000
+Maple Ridge Office Tower,Sitework,Materials,Erosion Control,28000
+Maple Ridge Office Tower,Sitework,Equipment,Excavator,110000
+Maple Ridge Office Tower,Sitework,Equipment,Dump Trucks,65000
+Maple Ridge Office Tower,Sitework,Subcontractor,Underground Utilities Subcontractor,210000
+Maple Ridge Office Tower,Structural,Labor,Formwork Labor,220000
+Maple Ridge Office Tower,Structural,Labor,Concrete Placement,175000
+Maple Ridge Office Tower,Structural,Labor,Rebar Tying,130000
+Maple Ridge Office Tower,Structural,Labor,Steel Erection Labor,195000
+Maple Ridge Office Tower,Structural,Materials,Ready-Mix Concrete,310000
+Maple Ridge Office Tower,Structural,Materials,Rebar,185000
+Maple Ridge Office Tower,Structural,Materials,Structural Steel,420000
+Maple Ridge Office Tower,Structural,Materials,Formwork Materials,88000
+Maple Ridge Office Tower,Structural,Equipment,Crane (Steel),145000
+Maple Ridge Office Tower,Structural,Equipment,Concrete Pump,72000
+Maple Ridge Office Tower,Structural,Subcontractor,Steel Fabricator,280000
+Maple Ridge Office Tower,Mechanical,Labor,Plumbing Rough-in,145000
+Maple Ridge Office Tower,Mechanical,Labor,HVAC Ductwork Install,165000
+Maple Ridge Office Tower,Mechanical,Materials,Plumbing Pipe,78000
+Maple Ridge Office Tower,Mechanical,Materials,Plumbing Fixtures,92000
+Maple Ridge Office Tower,Mechanical,Materials,Ductwork,115000
+Maple Ridge Office Tower,Mechanical,Materials,HVAC Units,210000
+Maple Ridge Office Tower,Mechanical,Subcontractor,HVAC Subcontractor,185000
+Maple Ridge Office Tower,Mechanical,Subcontractor,Plumbing Subcontractor,120000
+Maple Ridge Office Tower,Electrical,Labor,Electrical Rough-in,155000
+Maple Ridge Office Tower,Electrical,Labor,Electrical Trim,85000
+Maple Ridge Office Tower,Electrical,Materials,Wire and Cable,92000
+Maple Ridge Office Tower,Electrical,Materials,Light Fixtures,78000
+Maple Ridge Office Tower,Electrical,Materials,Panels and Breakers,65000
+Maple Ridge Office Tower,Electrical,Subcontractor,Electrical Subcontractor,165000
+Maple Ridge Office Tower,Finishes,Labor,Drywall Install,125000
+Maple Ridge Office Tower,Finishes,Labor,Painting Labor,88000
+Maple Ridge Office Tower,Finishes,Labor,Flooring Install,72000
+Maple Ridge Office Tower,Finishes,Materials,Drywall,58000
+Maple Ridge Office Tower,Finishes,Materials,Paint,35000
+Maple Ridge Office Tower,Finishes,Materials,Ceramic Tile,65000
+Maple Ridge Office Tower,Finishes,Materials,Carpet,48000
+Maple Ridge Office Tower,Finishes,Subcontractor,Drywall Subcontractor,95000
+Maple Ridge Office Tower,Finishes,Subcontractor,Painting Subcontractor,74000
+Northgate Industrial Park,Sitework,Labor,Excavation Labor,320000
+Northgate Industrial Park,Sitework,Labor,Grading Labor,180000
+Northgate Industrial Park,Sitework,Labor,Compaction,95000
+Northgate Industrial Park,Sitework,Materials,Gravel/Aggregate,245000
+Northgate Industrial Park,Sitework,Materials,Fill Material,130000
+Northgate Industrial Park,Sitework,Materials,Geotextile,55000
+Northgate Industrial Park,Sitework,Equipment,Excavator,195000
+Northgate Industrial Park,Sitework,Equipment,Dozer,140000
+Northgate Industrial Park,Sitework,Equipment,Dump Trucks,115000
+Northgate Industrial Park,Sitework,Subcontractor,Earthwork Subcontractor,350000
+Northgate Industrial Park,Sitework,Subcontractor,Underground Utilities Subcontractor,420000
+Northgate Industrial Park,Structural,Labor,Formwork Labor,310000
+Northgate Industrial Park,Structural,Labor,Concrete Placement,265000
+Northgate Industrial Park,Structural,Labor,Steel Erection Labor,380000
+Northgate Industrial Park,Structural,Materials,Ready-Mix Concrete,485000
+Northgate Industrial Park,Structural,Materials,Rebar,290000
+Northgate Industrial Park,Structural,Materials,Structural Steel,850000
+Northgate Industrial Park,Structural,Materials,Steel Decking,215000
+Northgate Industrial Park,Structural,Equipment,Crane (Steel),280000
+Northgate Industrial Park,Structural,Equipment,Concrete Pump,125000
+Northgate Industrial Park,Structural,Subcontractor,Steel Fabricator,520000
+Northgate Industrial Park,Mechanical,Labor,Plumbing Rough-in,210000
+Northgate Industrial Park,Mechanical,Labor,HVAC Ductwork Install,285000
+Northgate Industrial Park,Mechanical,Materials,HVAC Units,380000
+Northgate Industrial Park,Mechanical,Materials,Ductwork,195000
+Northgate Industrial Park,Mechanical,Materials,Plumbing Pipe,135000
+Northgate Industrial Park,Mechanical,Subcontractor,HVAC Subcontractor,310000
+Northgate Industrial Park,Mechanical,Subcontractor,Plumbing Subcontractor,195000
+Northgate Industrial Park,Electrical,Labor,Electrical Rough-in,245000
+Northgate Industrial Park,Electrical,Labor,Electrical Trim,135000
+Northgate Industrial Park,Electrical,Materials,Wire and Cable,165000
+Northgate Industrial Park,Electrical,Materials,Switchgear,210000
+Northgate Industrial Park,Electrical,Materials,Light Fixtures,125000
+Northgate Industrial Park,Electrical,Subcontractor,Electrical Subcontractor,290000
+Northgate Industrial Park,Finishes,Labor,Drywall Install,175000
+Northgate Industrial Park,Finishes,Labor,Painting Labor,120000
+Northgate Industrial Park,Finishes,Materials,Drywall,85000
+Northgate Industrial Park,Finishes,Materials,Paint,55000
+Northgate Industrial Park,Finishes,Materials,VCT/LVT Flooring,95000
+Northgate Industrial Park,Finishes,Subcontractor,Painting Subcontractor,118000
+City Centre Parking Structure,Sitework,Labor,Excavation Labor,85000
+City Centre Parking Structure,Sitework,Materials,Gravel/Aggregate,45000
+City Centre Parking Structure,Sitework,Equipment,Excavator,55000
+City Centre Parking Structure,Sitework,Subcontractor,Underground Utilities Subcontractor,95000
+City Centre Parking Structure,Structural,Labor,Formwork Labor,135000
+City Centre Parking Structure,Structural,Labor,Concrete Placement,110000
+City Centre Parking Structure,Structural,Labor,Rebar Tying,75000
+City Centre Parking Structure,Structural,Materials,Ready-Mix Concrete,220000
+City Centre Parking Structure,Structural,Materials,Rebar,145000
+City Centre Parking Structure,Structural,Materials,Formwork Materials,68000
+City Centre Parking Structure,Structural,Equipment,Concrete Pump,48000
+City Centre Parking Structure,Structural,Equipment,Crane (Steel),75000
+City Centre Parking Structure,Mechanical,Labor,Plumbing Rough-in,35000
+City Centre Parking Structure,Mechanical,Materials,Plumbing Pipe,22000
+City Centre Parking Structure,Mechanical,Subcontractor,Plumbing Subcontractor,28000
+City Centre Parking Structure,Electrical,Labor,Electrical Rough-in,65000
+City Centre Parking Structure,Electrical,Materials,Wire and Cable,38000
+City Centre Parking Structure,Electrical,Materials,Light Fixtures,52000
+City Centre Parking Structure,Electrical,Subcontractor,Electrical Subcontractor,72000
+City Centre Parking Structure,Finishes,Labor,Painting Labor,28000
+City Centre Parking Structure,Finishes,Materials,Paint,15000
+City Centre Parking Structure,Finishes,Materials,Waterproofing Membrane,42000
+City Centre Parking Structure,Finishes,Subcontractor,Waterproofing Subcontractor,105000

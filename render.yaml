@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: bmt-job-cost-tracker
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "bash -c 'streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false --browser.gatherUsageStats false'"
+    autoDeploy: true
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false        # set manually in Render dashboard
+      - key: BMT_CLAUDE_MODEL
+        value: claude-sonnet-4-6
+      - key: BMT_API_TOKEN
+        sync: false        # generate with: openssl rand -hex 32
+      - key: PYTHON_VERSION
+        value: "3.11.9"

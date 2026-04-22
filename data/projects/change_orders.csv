@@ -1,0 +1,14 @@
+project_name,co_number,description,cost_impact,phase,status,schedule_impact_days,date_submitted,date_approved
+Maple Ridge Office Tower,MROT-CO-001,Additional excavation due to rock encountered at foundation,18000,Sitework,approved,3,2025-06-20,2025-06-25
+Maple Ridge Office Tower,MROT-CO-002,Structural steel mill price escalation per contract clause,32000,Structural,approved,0,2025-08-15,2025-08-22
+Maple Ridge Office Tower,MROT-CO-003,Owner-requested upgraded light fixtures in lobby,24000,Electrical,approved,0,2025-10-01,2025-10-10
+Maple Ridge Office Tower,MROT-CO-004,Tile specification change for main floor washrooms,14000,Finishes,approved,5,2025-12-05,2025-12-12
+Maple Ridge Office Tower,MROT-CO-005,Additional waterproofing at parking level entrance,22000,Finishes,pending,2,2026-01-15,
+Northgate Industrial Park,NIP-CO-001,Soil remediation. Contaminated material discovered during excavation.,185000,Sitework,approved,18,2025-04-20,2025-04-28
+Northgate Industrial Park,NIP-CO-002,Structural steel mill price escalation. Tariff surcharge.,145000,Structural,approved,0,2025-06-15,2025-06-22
+Northgate Industrial Park,NIP-CO-003,"Owner-added mezzanine level. Structural, mechanical, electrical scope.",210000,Structural,approved,25,2025-07-01,2025-07-15
+Northgate Industrial Park,NIP-CO-004,Upgraded switchgear to accommodate mezzanine electrical loads,35000,Electrical,approved,5,2025-09-10,2025-09-18
+Northgate Industrial Park,NIP-CO-005,Additional HVAC controls for mezzanine zone. Pending owner approval.,60000,Mechanical,pending,8,2025-10-20,
+City Centre Parking Structure,CCPS-CO-001,LED lighting upgrade from standard fluorescent spec,18000,Electrical,approved,0,2025-10-15,2025-10-22
+City Centre Parking Structure,CCPS-CO-002,Additional waterproofing layer at level 2 expansion joint,27000,Finishes,approved,4,2025-11-20,2025-11-28
+City Centre Parking Structure,CCPS-CO-003,EV charging conduit rough-in for 20 stalls,35000,Electrical,pending,6,2025-12-10,
